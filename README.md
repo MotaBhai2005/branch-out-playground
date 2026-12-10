@@ -34,7 +34,14 @@ git config --global core.editor "code --wait"
 git config --list                                   # check it worked
 ```
 
-In VS Code: `Ctrl+Shift+P` → **Terminal: Select Default Profile** → **Git Bash**.
+Make Git Bash your default terminal in VS Code (Windows):
+
+1. Open Settings: `Ctrl+,` (or File → Preferences → Settings)
+2. Search for **terminal default profile**
+3. Set **Terminal › Integrated › Default Profile: Windows** to **Git Bash**
+4. Close old terminals (bin icon) and open a new one with ``Ctrl+` ``. You should see `MINGW64` and a `$` prompt.
+
+Mac and Linux already use bash or zsh, so skip this.
 
 ---
 
@@ -188,8 +195,14 @@ git commit -m "Stop tracking secrets.env"
 | Undo last commit, keep changes | `git reset --soft HEAD~1` |
 | Undo a commit already pushed | `git revert <commit-id>` |
 | Park unfinished work | `git stash` → later `git stash pop` |
+| See parked work | `git stash list` |
+| Bring it back but keep a copy | `git stash apply` |
+| Park new (untracked) files too | `git stash -u` |
 
-Try it: edit `story.txt`, then run `git restore story.txt` and watch the change disappear.
+Try it:
+
+1. Edit `story.txt`, then run `git restore story.txt` and watch the change disappear.
+2. Edit `story.txt` again → `git stash` → `git status` (clean!) → `git stash list` → `git stash pop` → your change is back.
 
 ---
 
