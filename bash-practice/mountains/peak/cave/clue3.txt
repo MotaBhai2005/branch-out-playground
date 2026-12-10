@@ -1,0 +1,6 @@
+🔦  CLUE 3
+You made it to the cave!
+The password is hidden inside bash-practice/river/river.log
+But that file has 500 lines. Don't read it all!
+Go to the river folder and search for the line with the password:
+    grep "PASSWORD" river.log

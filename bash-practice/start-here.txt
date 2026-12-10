@@ -1,0 +1,4 @@
+🗝️  CLUE 1
+Welcome, explorer!
+Step into the folder called "forest" (cd forest).
+The next clue is hidden... plain "ls" won't show it. Try "ls -la".

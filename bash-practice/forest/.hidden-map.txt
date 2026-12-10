@@ -1,0 +1,6 @@
+🗺️  CLUE 2
+Nice, you found a hidden file! (Files starting with "." are hidden.)
+Go back up one level (cd ..).
+Clue 3 is buried somewhere deep inside "mountains".
+Don't click around - let the terminal search for you:
+    find mountains -name "clue*"

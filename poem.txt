@@ -1,0 +1,4 @@
+Roses are red,
+Commits are green,
+Git is the best tool I have ever seen.
+Push it to GitHub and keep your code clean.

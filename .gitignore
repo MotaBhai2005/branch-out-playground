@@ -1,0 +1,6 @@
+# Files Git should ignore
+node_modules/
+.DS_Store
+*.log.tmp
+
+# Level 6: add secrets.env below this line
