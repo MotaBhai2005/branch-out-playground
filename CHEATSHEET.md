@@ -17,7 +17,7 @@
 | `code .` | Open this folder in VS Code |
 
 ## Git
-| Command | What it does |
+| Command | What it does |I am Noob
 |---|---|
 | `git config --global user.name "Name"` | Set your name (once) |
 | `git init` | Start a new repo |

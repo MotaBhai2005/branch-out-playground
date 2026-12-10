@@ -5,7 +5,7 @@ Create an **empty** public repo named `branch-out-playground` (no README), then:
 
 ```bash
 cd branch-out-playground
-git remote add origin https://github.com/<you>/branch-out-playground.git
+git remote add origin https://github.com/MotaBhai2005/branch-out-playground.git
 git push -u origin main
 git push origin conflict-demo
 ```
