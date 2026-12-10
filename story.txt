@@ -1,2 +1,3 @@
 Once upon a time, a first-year student opened Git Bash for the very first time.
 The screen was black. The cursor blinked. The adventure began...
+and the treasure hunt password was BRANCH-OUT-2026
