@@ -1,5 +1,4 @@
 Roses are red,
 Commits are green,
-Git is the reason my code is finally keen.
 Git is the coolest tool this campus has seen.
 Push it to GitHub and keep your code clean.
