@@ -1,4 +1,4 @@
 Roses are red,
 Commits are green,
-Git is the best tool I have ever seen.
+Git is the reason my code is finally keen.
 Push it to GitHub and keep your code clean.
